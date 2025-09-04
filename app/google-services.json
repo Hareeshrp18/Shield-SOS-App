@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "393487586731",
+    "project_id": "shieldsos-1e4e7",
+    "storage_bucket": "shieldsos-1e4e7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393487586731:android:a35c7f4713a73c0b4c2eee",
+        "android_client_info": {
+          "package_name": "com.example.shield"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgIVPHhnuYV7998fCgUa0v8JfO1eZVWz8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
